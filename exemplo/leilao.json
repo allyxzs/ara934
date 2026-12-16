@@ -1,0 +1,59 @@
+{
+    "agentes": [
+        {
+            "agressividade": 0.85,
+            "custo_base": 620,
+            "nome": "Vetor Veloz",
+            "prazo_dias": 6,
+            "qualidade": 72
+        },
+        {
+            "agressividade": 0.55,
+            "custo_base": 640,
+            "nome": "Casa Prisma",
+            "prazo_dias": 3,
+            "qualidade": 94
+        },
+        {
+            "agressividade": 0.7,
+            "custo_base": 560,
+            "nome": "Oficina Lume",
+            "prazo_dias": 9,
+            "qualidade": 65
+        },
+        {
+            "agressividade": 0.3,
+            "custo_base": 780,
+            "nome": "Tropa Calma",
+            "prazo_dias": 4,
+            "qualidade": 88
+        }
+    ],
+    "parametros": {
+        "bonus_qualidade": 30,
+        "margem_minima": 0.05,
+        "passo_pct": 0.025,
+        "penalidade_prazo": 40,
+        "piso_pct": 0.25
+    },
+    "tarefas": [
+        {
+            "formato": "ingles",
+            "id": "lote-01",
+            "teto": 1200,
+            "titulo": "Revisar o cat\u00e1logo fict\u00edcio"
+        },
+        {
+            "formato": "holandes",
+            "id": "lote-02",
+            "teto": 1000,
+            "titulo": "Mapear o arquivo de brinquedo"
+        },
+        {
+            "formato": "segundo_preco",
+            "id": "lote-03",
+            "teto": 1100,
+            "titulo": "Desenhar o mapa da sala imagin\u00e1ria"
+        }
+    ]
+}
